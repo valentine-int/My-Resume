@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 500px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color:black;
+}
+
+.header {
+    background-color: #1F6F5F;
+    font-size: 20px;
+    text-align: center;
+    color: #EEEEEE;
+    padding: 15px;
+}
+
+hr {
+    border: 4px dashed #1F6F5F;
+}
+
+.header-resume {
+    background-color: #EEEEEE;
+    display: flex;
+}
+
+.header-resume img {
+    width: 200px;
+    height: 266px;
+    border: 5px solid #6FCF97;
+    border-radius: 13px;
+    margin: 15px;
+}
+
+.header-resume ul {
+    padding-top: 15px;
+    padding-left: 30px;
+    text-align: justify;
+}
+
+.isi {
+    width: 100%;
+    background-color: #EEEEEE;
+    display: flex;
+    padding: 10px;
+}
+
+.Riwayat-pendidikan {
+    flex: 0.6;
+}
+
+.Pengalaman, .Keterampilan {
+    flex: 1;
+}
+
+.Riwayat-pendidikan img, .Keterampilan img, .Pengalaman img {
+    width: 80px;
+    margin: 15px;
+}
+
+.Riwayat-pendidikan li, .Keterampilan li, .Pengalaman li {
+    margin-left: 20px;
+}
+
+.footer {
+    background-color: #1F6F5F;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 30px
+}
+
+.footer button {
+    font-size: 15px;
+    background-color: #6FCF97;
+    color: black;
+    border: none;
+    border-radius: 13px;
+    margin: 10px 5px;
+    padding: 15px 100px;
+}
+
+button:hover {
+    background-color: #EEEEEE;
+    cursor: pointer;
+}
